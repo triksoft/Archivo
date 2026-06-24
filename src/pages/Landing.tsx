@@ -450,7 +450,7 @@ export default function Landing() {
                       type="text" 
                       value={feedbackName} 
                       onChange={(e) => setFeedbackName(e.target.value)}
-                      placeholder="Sarah Connor" 
+                      placeholder="LEO" 
                       className="w-full px-4 py-3 bg-[#f5f5f7] border border-transparent focus:border-gray-300 rounded-xl text-sm focus:outline-none focus:bg-white transition-all font-medium"
                     />
                   </div>
@@ -460,7 +460,7 @@ export default function Landing() {
                       type="email" 
                       value={feedbackEmail} 
                       onChange={(e) => setFeedbackEmail(e.target.value)}
-                      placeholder="s.m.vedanth14@gmail.com" 
+                      placeholder="Leodas@LCU.com" 
                       className="w-full px-4 py-3 bg-[#f5f5f7] border border-transparent focus:border-gray-300 rounded-xl text-sm focus:outline-none focus:bg-white transition-all font-medium"
                     />
                   </div>
