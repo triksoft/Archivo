@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-surface: #f5f5f7;
+  --color-sidebar: #ffffff;
+  --color-border: #e8e8ed;
+  --color-muted: #86868b;
+  --color-foreground: #1d1d1f;
+  --color-brand: #0071e3;
+  --color-brand-soft: #e8f2ff;
+}
+
+@layer base {
+  body {
+    @apply bg-surface font-sans text-foreground antialiased;
+  }
+}
