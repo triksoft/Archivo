@@ -47,12 +47,11 @@ const [reminderWindow, setReminderWindow] =
   
     const {
         data: settings,
-        error: settingsError,
       } = await supabase
-      .from('user_settings')
-      .select('*')
-      .eq('user_id', user.id)
-      .single()
+        .from('user_settings')
+        .select('*')
+        .eq('user_id', user.id)
+        .single()
   
     if (settings) {
       setEmailReminders(
@@ -62,12 +61,11 @@ const [reminderWindow, setReminderWindow] =
   
     const {
         data: preferences,
-        error: preferencesError,
       } = await supabase
-      .from('reminder_preferences')
-      .select('*')
-      .eq('user_id', user.id)
-      .single()
+        .from('reminder_preferences')
+        .select('*')
+        .eq('user_id', user.id)
+        .single()
   
     if (preferences) {
       setReminderWindow(

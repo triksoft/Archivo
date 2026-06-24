@@ -4,10 +4,10 @@ import { supabase } from '../lib/supabase'
 import { 
   Search, Archive, ShieldCheck, FileText, 
   Wrench, FolderTree, XCircle, CheckCircle2, 
-  Menu, X, ArrowRight, Sparkles, BellRing, 
+  Menu, X, ArrowRight, 
   Smartphone, PlusCircle,
   ChevronDown, Lock, Mail, KeyRound, Users, 
-  Home as HomeIcon, Tag, Cpu, Briefcase, Send
+  Home as HomeIcon, Cpu, Briefcase, Send
 } from 'lucide-react';
 
 export default function Landing() {

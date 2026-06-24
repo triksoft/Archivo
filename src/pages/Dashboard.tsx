@@ -20,7 +20,7 @@ export default function Dashboard() {
   })
 
   const [loading, setLoading] = useState(true)
-  const [upcomingWarranties, setUpcomingWarranties] = useState<any[]>([])
+  const [, setUpcomingWarranties] = useState<any[]>([])
   function getHealthScore() {
     if (stats.total === 0) return 0
   

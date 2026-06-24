@@ -1,10 +1,8 @@
 import type { RouteObject } from 'react-router-dom'
-import { Navigate } from 'react-router-dom'
-import { AppLayout, DashboardLayout } from '../components/layout'
+import { DashboardLayout } from '../components/layout'
 import {
   Appliances,
   Dashboard,
-  Home,
   Login,
   Register,
 } from '../pages'
