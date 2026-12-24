@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5ee">
+<title>Archivo — A home for your warranties and receipts</title>
+<meta name="description" content="Keep warranties, receipts and vehicle service dates together on your laptop. Download Archivo for Mac or Windows.">
+<link rel="icon" href="./mark.svg">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1 1c.2 2.6-1.9 5.1-4.6 5.2C12.2 3.7 14.5 1.2 17.1 1ZM21.6 16.8c-.6 1.9-2.8 6-5 6-1.4 0-2.1-.9-4-.9s-2.8.9-4 .9C6 22.8 2.4 16.7 2.4 12.2c0-3.7 2.4-6 5.4-6 1.6 0 3.1 1.1 4.3 1.1 1 0 3-1.3 4.8-1.2 2 .1 3.4.9 4.4 2.3-3.6 2.3-3.5 6.5.3 8.4Z"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M2 4.7 10.3 3.5V11H2zm9.7-1.4L22 1.8V11H11.7zM2 12.4h8.3v7.7L2 18.9zm9.7 0H22v9.4l-10.3-1.5z"/></symbol>
+</svg>
+<header class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="" width="31" height="31">Archivo</a>
+<nav><a href="#features">Features</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></nav>
+</header>
+<main>
+<section class="hero wrap" id="download">
+<div class="pitch">
+<div class="kicker">Personal archive</div>
+<h1>Keep track of<br> <em>what you own.</em></h1>
+<p>Find the receipt, check the warranty, or see when your bike needs a service. Archivo keeps it all together on your laptop.</p>
+<div class="buttons">
+<a id="mac-download" aria-haspopup="dialog" download href="https://github.com/triksoft/Archivo/releases/download/desktop-929332b687a58619/Archivo-Mac.zip"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>
+<a download href="https://github.com/triksoft/Archivo/releases/download/desktop-929332b687a58619/Archivo-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows</a>
+</div>
+<small>Free ZIP downloads · No extra software · <a href="#setup">Setup guide</a></small>
+</div>
+<img class="box" src="box.svg" width="600" height="510" alt="Terracotta Archivo file box holding a warranty, receipt and service log">
+</section>
+<section class="showcase" id="features" aria-labelledby="feature-heading">
+<div class="wrap">
+<div class="kicker">Inside Archivo</div>
+<h2 id="feature-heading">Is it still <em>under warranty?</em></h2>
+<p class="intro">Search by name, brand or model. Filter by coverage, then open an item to check the dates. Try it here with four sample records.</p>
+<div class="demo" id="archive-demo">
+<div class="caption"><span class="brand"><img src="mark.svg" width="24" height="24" alt="">Archivo</span><span>Interactive sample</span><button id="theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0111 3a9 9 0 1010 10Z"/></svg>Dark mode</button></div>
+<div class="workspace">
+<div class="inventory">
+<div class="inventory-title"><h3>Items</h3><span id="count" role="status"></span></div>
+<div class="search"><input id="find" type="search" placeholder="Search items" aria-label="Search sample items"><select id="filter" aria-label="Filter sample warranties"><option value="">All warranties</option><option>Under warranty</option><option>Expires soon</option><option>Expired</option></select></div>
+<div id="records"></div>
+<button id="reset" hidden>Clear filters</button>
+</div>
+<div id="record" aria-live="polite"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="stories wrap" aria-label="Explore Archivo features">
+<article>
+<div class="copy"><div class="kicker">01 / Documents</div>
+<h3>Find the receipt while you’re on the call.</h3>
+<p>Attach the invoice, warranty card and manual to the item when you buy it. When support asks for proof of purchase, open the item and download the file.</p>
+<p>You can also browse all your saved files together in Documents.</p></div>
+<div class="files scene">
+<div class="slip" aria-hidden="true"><strong>Receipt</strong><span>12 SEPT 2025 &nbsp; · &nbsp; #0418</span><div>Espresso machine</div><div>Total &nbsp; ₹18,490</div><i></i></div>
+<div class="folder"><h4>Espresso machine</h4><div>Purchase invoice.pdf <small>PDF</small></div><div>Warranty card.jpg <small>JPG</small></div><div>User manual.pdf <small>PDF</small></div></div>
+</div>
+</article>
+<article>
+<div class="copy"><div class="kicker">02 / Vehicles &amp; service</div>
+<h3>Three dates for one bike.</h3>
+<p>Your next service, insurance renewal and warranty expiry rarely fall on the same day. Set each one separately for a car or bike and keep the odometer reading alongside them.</p>
+<p>Log repairs and routine maintenance with a date and a note. Service history works for appliances too.</p></div>
+<div class="log scene">
+<div class="logbook">
+<div class="logtop"><h4>Hunter 350</h4><span>8,240 km</span></div>
+<dl><div><dt>Next service</dt><dd>12 Mar 2027</dd></div><div><dt>Insurance expires</dt><dd>28 Jul 2027</dd></div><div><dt>Warranty ends</dt><dd>28 Jul 2028</dd></div></dl>
+<div class="history"><strong>Service history</strong><p>12 Sep 2026 · Oil changed and chain adjusted.</p></div>
+</div>
+</div>
+</article>
+<article>
+<div class="copy"><div class="kicker">03 / Reminders</div>
+<h3>Give yourself time to act.</h3>
+<p>Choose how far ahead to get a reminder. Try changing the timing for the bike’s next service and watch the calendar update.</p>
+<p>Desktop alerts work while Archivo is running. For alerts after you quit, import a calendar file or set up optional Google Calendar sync. Imported events need manual updates.</p></div>
+<div class="calendar scene">
+<div class="planner">
+<h4>March 2027</h4>
+<div class="month" aria-hidden="true"></div>
+<fieldset><legend>Remind me</legend><label><input type="radio" name="lead" value="7" checked>7 days before</label><label><input type="radio" name="lead" value="1">1 day before</label><label><input type="radio" name="lead" value="0">On the day</label></fieldset>
+<p id="reminder" role="status"></p>
+</div>
+</div>
+</article>
+</section>
+<section class="privacy"><div class="wrap">
+<div><div class="kicker">Local storage</div><h2>On your laptop.<br><em>Available offline.</em></h2></div>
+<div><p>Open your archive without an account or an internet connection. Your records and attachments stay in your browser profile. Keep backup copies of important files before clearing site data.</p>
+<p>If you turn on Google Calendar sync, Google receives item names, due dates and reminder times. Files and repair notes stay on your laptop.</p>
+<a href="#download">Get Archivo for Mac or Windows ↑</a></div>
+</div></section>
+<section class="wrap setup" id="setup">
+<div class="kicker">Getting started</div><h2>Set up on your laptop.</h2>
+<ol>
+<li><h3>Unzip Archivo</h3><p><a href="#download">Download the ZIP</a> for your laptop and extract it. Your first launch in a new browser profile starts with an empty archive and a short tour.</p></li>
+<li><h3>On Mac</h3><p>Drag <strong>Archivo.app</strong> to Applications or your Desktop. Double-click its icon. <button class="mac-help" aria-haspopup="dialog">View the Mac setup guide</button></p></li>
+<li><h3>On Windows</h3><p>Keep the extracted folder together. Open <strong>Archivo.exe</strong> and choose <strong>Create desktop shortcut</strong> for quick access.</p></li>
+</ol>
+</section>
+<section class="wrap faq" id="faq"><h2>Common questions</h2><div>
+<details><summary>Why does macOS show a warning?</summary><p>This preview has not been notarized by Apple. macOS may block it. If a warning says the app is damaged or harmful, stop and do not override it. <a href="https://support.apple.com/en-us/102445">Read Apple’s guidance</a>.</p></details>
+<details><summary>Will an update erase my records?</summary><p>New downloads use a separate archive from the original preview at port 4173. Open the original app in the same browser profile to see earlier records. Future updates use the same desktop archive, so downloading again won’t reset it or repeat the tour.</p></details>
+<details><summary>How do I close Archivo?</summary><p>Quit Archivo from the Dock on Mac or close the Archivo launcher window on Windows. Closing the browser tab alone leaves the app running.</p></details>
+<details><summary>Where are my records stored?</summary><p>In your browser profile on this computer. Anyone using that profile can access them. Clearing site data can erase your archive, so keep separate copies of important files.</p></details>
+<details><summary>Do I need a Google account?</summary><p>No. You can download reminder dates as an .ics file and import it into your calendar. For automatic sync, open Settings → Calendar reminders, choose Connect Google Calendar and sign in with your own Google account. It shares item names, due dates and reminder times with Google.</p></details>
+<details><summary>Can I use Archivo offline?</summary><p>Yes. Once installed, you can open the launcher and manage your records offline. Google Calendar sync needs an internet connection.</p></details>
+<details><summary>Will my records sync between devices?</summary><p>Each browser profile has its own archive. Only calendar events can travel between devices through your calendar account.</p></details>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="25" height="25" alt="">Archivo</a><a href="#download">Back to downloads ↑</a></footer>
+<dialog id="mac-guide" aria-labelledby="mac-title">
+  <div class="mac-head">
+    <div class="kicker">Mac setup</div>
+    <form method="dialog"><button aria-label="Close Mac setup guide" autofocus>×</button></form>
+  </div>
+  <div class="mac-body">
+    <h2 id="mac-title">Open Archivo on your Mac</h2>
+    <p>Apple hasn’t notarized this preview, so macOS may block it the first time. If Archivo opens in your browser, you’re all set.</p>
+    <div class="mac-step">
+      <h3>Open the app once</h3>
+      <p>In Downloads, double-click <strong>Archivo-Mac.zip</strong>. Drag <strong>Archivo.app</strong> to Applications and double-click it there.</p>
+    </div>
+    <div class="mac-step">
+      <h3>Check the warning</h3>
+      <p>If Apple can’t verify Archivo or its developer, click <strong>Done</strong> or <strong>Cancel</strong> to dismiss the alert.</p>
+      <svg class="mac-example" role="img" aria-label="Example Mac alert for unverified Archivo with Done highlighted" viewBox="0 0 380 142">
+        <rect width="380" height="142" rx="14" fill="#e8e3d9"/>
+        <rect x="28" y="13" width="324" height="116" rx="16" fill="#fafafa" stroke="#ccc8c0"/>
+        <image href="./mark.svg" x="44" y="31" width="34" height="34"/>
+        <text x="90" y="40" font-weight="650">“Archivo” was not opened</text>
+        <text x="90" y="60">Apple could not verify Archivo</text>
+        <text x="90" y="77">is free of malware.</text>
+        <rect x="89" y="89" width="128" height="27" rx="8" fill="#eaeaea"/>
+        <text x="153" y="107" text-anchor="middle">Move to Trash</text>
+        <rect x="225" y="89" width="110" height="27" rx="8" fill="#0069ce"/>
+        <text x="280" y="107" fill="white" text-anchor="middle" font-weight="600">Done</text>
+      </svg>
+      <p class="mac-note"><strong>Stop if macOS reports damage, malware or harm.</strong> Only continue if you trust the source and are confident the app is safe.</p>
+    </div>
+    <div class="mac-step">
+      <h3>Find Archivo in System Settings</h3>
+      <p>Open the Apple menu → <strong>System Settings</strong> → <strong>Privacy &amp; Security</strong>. Scroll down to <strong>Security</strong> and click <strong>Open Anyway</strong> beside Archivo.</p>
+      <svg class="mac-example" role="img" aria-label="Example System Settings panel showing Privacy and Security selected and Open Anyway next to Archivo" viewBox="0 0 380 174">
+        <rect width="380" height="174" rx="14" fill="#e8e3d9"/>
+        <rect x="12" y="12" width="356" height="150" rx="12" fill="#f7f7f8" stroke="#c9c5be"/>
+        <path d="M24 12H158V162H24Q12 162 12 150V24Q12 12 24 12" fill="#e5e6ea"/>
+        <circle cx="30" cy="30" r="5" fill="#ff6058"/><circle cx="46" cy="30" r="5" fill="#ffbd44"/><circle cx="62" cy="30" r="5" fill="#27c840"/>
+        <text x="27" y="64">Accessibility</text>
+        <rect x="19" y="76" width="132" height="29" rx="7" fill="#0069ce"/>
+        <text x="26" y="95" fill="white">Privacy &amp; Security</text>
+        <text x="27" y="128">Desktop &amp; Dock</text>
+        <text x="172" y="36" font-weight="650">Security</text>
+        <rect x="169" y="49" width="188" height="101" rx="9" fill="white" stroke="#ddd"/>
+        <text x="180" y="73">“Archivo” was blocked</text>
+        <text x="180" y="91">from opening.</text>
+        <rect x="226" y="108" width="118" height="29" rx="8" stroke="#ac492d" stroke-width="2" fill="#f6f6f6"/>
+        <text x="285" y="127" text-anchor="middle" font-weight="600">Open Anyway</text>
+      </svg>
+      <p class="mac-tip">Illustrations may differ from your Mac. The button appears for about an hour after a blocked attempt. If it’s missing, try opening Archivo again, then return here.</p>
+    </div>
+    <div class="mac-step">
+      <h3>Confirm and launch</h3>
+      <p>Confirm with Touch ID or your Mac login password if prompted. Choose <strong>Open</strong> or <strong>Open Anyway</strong> in the confirmation alert. Your archive opens in your browser.</p>
+    </div>
+    <div class="mac-end"><a href="https://support.apple.com/en-us/102445" target="_blank" rel="noopener">Apple’s safety guide ↗</a>
+      <form method="dialog"><button>Got it</button></form>
+    </div>
+  </div>
+</dialog>
+<script src="./preview.js"></script>
+</body></html>

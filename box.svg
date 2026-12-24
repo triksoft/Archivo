@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 510">
+<defs>
+ <linearGradient id="clay" x2=".25" y2="1"><stop stop-color="#d88152"/><stop offset=".48" stop-color="#bd5936"/><stop offset="1" stop-color="#9a4027"/></linearGradient>
+ <linearGradient id="side" x2="1" y2=".3"><stop stop-color="#70311f"/><stop offset="1" stop-color="#983e23"/></linearGradient>
+ <linearGradient id="card" x2="0" y2="1"><stop stop-color="#fffef6"/><stop offset="1" stop-color="#e3d3b9"/></linearGradient>
+ <linearGradient id="brass" x2=".8" y2="1"><stop stop-color="#916a38"/><stop offset=".17" stop-color="#ffe3a0"/><stop offset=".35" stop-color="#b88747"/><stop offset=".7" stop-color="#fadd94"/><stop offset="1" stop-color="#856133"/></linearGradient>
+ <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="lift" x="-30%" y="-30%" width="170%" height="170%"><feDropShadow dx="1" dy="5" stdDeviation="5" flood-color="#381400" flood-opacity=".3"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <path id="folder" d="M0 220V10Q0 0 10 0H112Q121 0 126 8L136 22Q140 28 148 28H354Q365 28 365 39V220Z"/>
+ <path id="front" d="M62 230L429 263 420 469Q420 477 411 476L81 440Q74 439 74 432Z"/>
+ <clipPath id="texture"><use href="#front"/><path d="M429 263L539 196 517 397 420 473Z"/></clipPath>
+</defs>
+<path d="M40 426L171 370 561 400 435 487Z" fill="#57351f" opacity=".27" filter="url(#blur)"/>
+<g stroke-linejoin="round">
+<path d="M62 230L178 168 537 196 428 280Z" fill="#572519"/>
+<path d="M178 168L537 196 518 397 180 363Z" fill="#783321"/>
+<g transform="matrix(1 .076 0 1 158 75)">
+<use href="#folder" fill="#a96934" transform="translate(0 -3)"/><use href="#folder" fill="#e3aa61" stroke="#f6cd86"/>
+<text x="18" y="19" font-family="monospace" font-size="11" letter-spacing="1.6" fill="#4b321d">RECEIPTS</text>
+</g>
+<g transform="translate(334 38) rotate(10)" filter="url(#lift)">
+<path d="M0 0H146V210H0Z" fill="url(#card)"/>
+<path d="M0 0H146" stroke="#faf5e9" stroke-width="7" stroke-dasharray="5 3"/>
+<g font-family="monospace" fill="#494337"><text x="73" y="26" text-anchor="middle" font-size="13" letter-spacing="2">RECEIPT</text><text x="15" y="58" font-size="10">No. 02418</text></g>
+<path d="M14 38H132M14 69H132M14 115H132" stroke="#867e69" stroke-dasharray="3 3"/>
+<path d="M15 82H80M15 93H63M15 104H85M107 82H132M107 93H132M107 104H132" stroke="#928a78" stroke-width="3"/>
+</g>
+<g transform="matrix(1 .082 0 1 130 121)">
+<use href="#folder" fill="#3d4935" transform="translate(0 -3)"/><use href="#folder" fill="#849478" stroke="#acb59b"/>
+<text x="16" y="19" font-family="monospace" font-size="11" letter-spacing="1.4" fill="#142817">SERVICE LOG</text>
+</g>
+<g transform="translate(102 87) rotate(-8)" filter="url(#lift)">
+<rect width="214" height="228" rx="4" fill="url(#card)"/>
+<rect x="9" y="9" width="196" height="210" rx="2" stroke="#af9877" fill="none"/>
+<g transform="translate(23 25)" stroke="#92452d" stroke-width="2" fill="none"><path d="M0 4L14 0 28 4V15Q28 26 14 33Q0 26 0 15Z"/><path d="M7 15L12 20 21 10"/></g>
+<text x="62" y="49" fill="#573c2d" font-family="Georgia,serif" font-size="26">Warranty</text>
+<path d="M24 70H188M24 85H158M24 97H181M24 109H104" fill="none" stroke="#b9ae98" stroke-width="3"/>
+</g>
+<g transform="matrix(1 .085 0 1 95 183)">
+<use href="#folder" fill="#a36d3d" transform="translate(0 -3)"/><use href="#folder" fill="#eac38b" stroke="#ffe1a9"/>
+<text x="17" y="19" font-family="monospace" font-size="11" letter-spacing="1.3" fill="#55381d">WARRANTIES</text>
+</g>
+<path d="M69 218L431 250 444 247 429 275 70 244Z" fill="#f4ddb6" stroke="#b68857"/>
+<path d="M427 260L539 196 518 396Q518 401 513 405L417 475Z" fill="url(#side)"/>
+<use href="#front" fill="url(#clay)" stroke="#963d24"/>
+<path d="M62 230L429 263 539 196" stroke="#e4935c" stroke-width="5" fill="none"/>
+<path d="M65 242L428 275 536 208" fill="none" stroke="#6d301d" stroke-width="2" opacity=".45"/>
+<path d="M82 430L410 466 419 275" fill="none" stroke="#f4ad79" opacity=".45"/>
+<path d="M465 286L507 260 504 283 463 309Z" stroke="#b96039" stroke-width="3" fill="#431b11"/>
+<g clip-path="url(#texture)" opacity=".24" style="mix-blend-mode:soft-light"><rect width="600" height="510" filter="url(#grain)"/></g>
+<g transform="matrix(1 .098 0 1 156 293)" filter="url(#lift)">
+<rect width="183" height="70" rx="5" fill="url(#brass)" stroke="#65401d" stroke-width="2"/>
+<rect x="15" y="7" width="153" height="54" rx="2" fill="#fff3d8" stroke="#805d33" stroke-width="3"/>
+<g fill="#664323"><circle cx="8" cy="35" r="3"/><circle cx="175" cy="35" r="3"/></g>
+<text x="91" y="45" font-size="34" letter-spacing="-1.5" text-anchor="middle" font-family="Georgia,serif" fill="#382f23">Archivo</text>
+</g>
+</g></svg>
