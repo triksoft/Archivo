@@ -195,3 +195,13 @@ body:has(#mac-guide[open]){overflow:hidden}
 .mac-tip,.mac-end{font-size:14px}
 .mac-end{margin-top:24px}
 .mac-end button{border:none;background:var(--ink);color:white;border-radius:24px;padding:12px 24px;white-space:nowrap}
+
+.brand img[src$="Archivo-Brand.png"]{border-radius:50%}
+footer.wrap{flex-wrap:wrap;gap:16px}
+footer a[href="./privacy.html"]{text-decoration:underline}
+.policy{max-width:700px;padding:clamp(36px,7vw,90px) 0}
+.policy h1{font-size:clamp(48px,7vw,78px)}
+.policy h2{font-size:clamp(28px,4vw,38px);margin:38px 0 14px;line-height:1.12}
+.policy p{font-size:clamp(16px,2vw,18px);line-height:1.68;overflow-wrap:anywhere}
+.policy p+p{margin-top:16px}
+.policy code{font-size:.9em}
